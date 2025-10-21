@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "nombre": "Lentes Monofocales Básicos",
+        "descripcion": "Lentes simples para corrección de miopía o hipermetropía. Ideales como primer par o uso ocasional.",
+        "precio": 2500,
+        "imagen": "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "id": 2,
+        "nombre": "Lentes para Astigmatismo",
+        "descripcion": "Diseño especial tórico que corrige el astigmatismo de forma precisa y cómoda.",
+        "precio": 3800,
+        "imagen": "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "id": 3,
+        "nombre": "Lentes Multifocales Premium",
+        "descripcion": "Para presbicia. Te permiten ver nítido a todas las distancias (lejos, intermedia y cerca) sin cambiar de lentes.:cite[7]",
+        "precio": 9500,
+        "imagen": "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "id": 4,
+        "nombre": "Armazón de Diseño Unisex",
+        "descripcion": "Armazón ligero y resistente, compatible con lentes monofocales, bifocales y progresivos.:cite[5]",
+        "precio": 4200,
+        "imagen": "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "id": 5,
+        "nombre": "Lentes Anti-reflejo",
+        "descripcion": "Tratamiento que elimina reflejos molestos, reduce la fatiga visual y mejora la estética de tus lentes.",
+        "precio": 1800,
+        "imagen": "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "id": 6,
+        "nombre": "Lentes Fotocromáticos",
+        "descripcion": "Se oscurecen automáticamente con la luz solar y se aclaran en interiores. Protección UV 100%.",
+        "precio": 6700,
+        "imagen": "https://images.unsplash.com/photo-1551893473-1dd7ef415941?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+    }
+]
